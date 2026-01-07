@@ -1,0 +1,49 @@
+
+/* Frist method  full page color change*/
+/* 
+body{
+    background-color: rgb(51, 110, 162);
+}
+
+ */
+
+
+/* second method */
+/* Universal selector */
+ /*  
+ *{
+    background-color: rgb(189, 137, 58);
+ }
+*/
+
+
+ /* by taking differnt differnt h1,h2,p */
+ /* by given all same class name */
+ /* by grouping method */
+ /* h1,h2,p,#third{
+    background-color: aqua;
+ } */
+
+
+ /*  Select by attributes*/
+  h2[draggable="true"] {
+    background-color: blueviolet;
+ }
+
+
+/* select by descendent */
+ /* section p{
+    background-color: aqua;
+ } */
+
+/* Select by child */
+section > p{
+    background-color: bisque;
+}
+
+
+/* id selecter with class selector */
+
+#fifth.rahe{
+   background-color: chartreuse;
+}

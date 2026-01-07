@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+}
+
+.first,.third{
+    background-color: darkblue;
+    height: 40vh;
+    width: 20vh;
+    margin-left:30vw
+}
+
+.second{
+      background-color: darkblue;
+      height: 20vh;
+      width:100vw:
+}

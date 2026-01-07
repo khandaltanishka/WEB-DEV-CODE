@@ -1,0 +1,28 @@
+/* Element Selector */
+h1{
+    color: aquamarine;
+    background-color: blue;
+}
+
+ul{
+    color: aqua;
+    background-color: rgb(137, 137, 198);
+}
+
+/* select by class name */
+/* you need too apply (.)  then class name */
+.first{
+    background-color: cornsilk;
+}
+
+.second{
+    background-color: aquamarine;
+    color: brown;
+}
+
+/* Select by id name */
+/* you need to apply (#)  then id name */
+#third{
+    background-color: pink;
+    color: black;
+}

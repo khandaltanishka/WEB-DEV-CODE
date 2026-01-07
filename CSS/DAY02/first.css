@@ -1,0 +1,60 @@
+/* Change by color name */
+
+/* h1{
+    color: blue;
+}
+h3{
+    color: crimson;
+} */
+
+
+/* change by rgb */
+/* 0-255 */
+/* h1{
+    color: rgb(103, 155, 54);
+} */
+
+
+/* by rgba, a=alpha show intensity tranparency(0-1) */
+h1{
+    color: rgba(19, 19, 207, 0.9);
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-size:2rem;
+}
+/* font size also use pixel */
+/* pixel size is determine by your device size */
+/* em , relative to parent font size */
+/* rem ,relative to html font size */
+/* %,relative to parent font size */
+
+ 
+body{
+    background-image: url(./download.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+
+
+/* change by hexadecimal  */
+/* ues # tag then 6 character(0-f) also add one characte alpha*/
+h3{
+    color: #222d84;
+}
+
+
+/* HSL ki hrlp se */
+p{
+    color: hsl(130, 40%, 40%);
+}
+
+ol{
+    color:hsl(103, 46%, 54%)
+}
+/* hue=0- (wheel of color 0 to 360degree)
+saturation%=0to 100 %
+lightness=0to100 */
+
+
+
+

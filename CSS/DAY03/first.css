@@ -1,0 +1,36 @@
+ h1{
+    background-color: rgb(215, 225, 250) !important;
+
+} 
+
+/* .first_class{
+    background-color: chartreuse;
+} 3....*/
+
+/* #first_id{
+    background-color: pink;
+} 1....*/
+
+/* h1[draggable="true"]{
+    background-color: aqua;
+
+} 2.....*/
+
+/* body h1{
+    background-color: black;
+} */
+/* desecndent */
+
+/* body>h1{
+    background-color: blue;
+}  */
+/* child */
+/* child and descendent specificity is same we then use order
+
+ */
+
+/* inportant >> Type( inline css > internal or external mein jho last aayega)>>specificity (id>Attributes>class> child and descendent>element and group element) >> order(last mei aayega who final hoga) */
+
+body{
+    background-color: bisque;
+}

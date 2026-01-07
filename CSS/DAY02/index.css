@@ -1,0 +1,6 @@
+/* not possible */
+/* p > div {} */
+
+div > p{
+    color: blue;
+}

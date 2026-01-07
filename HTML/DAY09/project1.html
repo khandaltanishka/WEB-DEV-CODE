@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <header>
+        <h1 style="text-align: center;">Learn DSA for Free from Coder Army</h1>
+
+        <!-- style="text align center" -->
+        <nav style="background-color: bisque;">
+            <ol  >
+                <li><a href="#1">C++ introduction</a></li>
+                <li><a href="#2">C++ Compiler</a></li>
+                <li><a href="#3">Array</a></li>
+                <li><a href="#4">Trees</a></li>
+                <li><a href="#5"> Graphs</a></li>
+            </ol>
+        </nav>
+    </header>
+
+
+    <main>
+        <!--C++ ka introduction-->
+        <section id="1">
+
+        <h2>Introduction To C++ </h2>
+        <p>C++ is a powerful general-purpose programming language that was developed as an extension of the C programming language by Bjarne Stroustrup in the early 1980s.C++ is widely used for system/software development,game development and applications that require high performance.</p>
+
+        <h3>Features of C++</h3>
+        <ul>
+            <li>Object-Oriented: C++ supports object-oriented programming (OOP) principles, allowing for the creation of classes and objects. This helps in organizing code and promoting reusability.</li>
+            <li>Rich Standard Library: C++ provides a rich set of built-in functions and libraries, which can significantly reduce the development time.</li>
+            <li>Performance: C++ offers low-level memory manipulation, allowing developers to optimize performance-critical applications.</li>
+            <li>Portability: C++ programs can be compiled and run on various platforms without significant modifications.</li>
+            <li>Compatibility with C: C++ is compatible with C, allowing for the integration of existing C code.</li>
+        </ul>
+
+         <!-- &lt;iostream &gt;  ==  <iostream> -->
+            <!-- &lt &gt  ==  <> -->
+
+        <h2>Basic Syntax</h2>
+    
+        <pre style="background-color: aqua;">
+            <code>
+            #include &lt;iostream&gt;
+
+            using namespace std;
+
+            int main() {
+                cout &gt;&gt; "Hello, World!" &gt;&gt; end1;
+                return 0;
+            }
+            </code>
+        </pre>
+
+        <ul>
+            <li>#include &lt;iostream&gt; This includes the input/output stream library,allowing the use of cout for output and cin for input.</li>
+            <li>using namespace std;: This line allows access to the standard library features without prefixing them with std::</li>
+            <li>int main(): The entry point of every C++ program.</li>
+            <li>cout: Used for outputting data to the console</li>
+            <li>return 0;: Indicates that the program has ended successfully.</li>
+        </ul>
+
+        <h3>Applications of C++</h3>
+        <ol>
+            <li>System Software: C++ is used in developing operating systems and system-level applications.</li>
+            <li>Game Development: Many game engines and games are written in C++ due to its performance and control over system resources.</li>
+            <li>Embedded Systems: C++ is often used in programming embedded systems for devices like smartphones, appliances, and automotive systems.</li>
+            <li>Web Browsers: Many web browsers, like Google Chrome, use C++ for performance-critical components.</li>
+        </ol>
+           
+        </section>
+
+        
+    <section id="2">
+        <!-- C++ ka Compiler -->
+        <h2>Online C++ Compiler</h2>
+        <iframe src="https://onecompiler.com/cpp" height="600" Width="100%" frameborder="0" <title>Online C++ Compiler</title>
+>       </iframe>  
+
+       
+    </section>
+
+    <section id="3">
+        <!-- Array -->
+         <h2>Introduction to Array</h2><br>
+         <h3>What is an Array?</h3><br>
+         <p>An array is a data structure that stores a collection of elements, typically of the same data type. Arrays are used too store multiple values in a single variable , which allows for efficient data management and manipulation.</p>
+         <img src="https://media.geeksforgeeks.org/wp-content/uploads/20240410101419/Getting-Started-with-Array-Data-Structure.webp" alt="what is array">
+
+         <p>
+            <h3>Characteristics of Arrays</h3>
+            <ul>
+                <li>Fixed Size: The size of an array is defined when it is vreated and cannot be changed.</li>
+                <li>Indexed: Each element in an array is accessed using an index,which typically starts from 0.</li>
+                <li>homogeneous Elements: All elements in an array must be of the same data type, such as integers, floats or strings.</li>
+            </ul>
+
+            <h3>Types of Arrays</h3>
+            <ol>
+                <li>One-Dimensional Arrays:A linear list of elements , where each element can be accessed by a single index.
+                    <ul>
+                        <li>Example:int numbers[5];(stores 5 integers)</li>
+                    </ul>
+                </li>
+                <li>Multi-Dimensional Array:Arrays with more than one dimension,commonly used for matrices and tables.
+                   <ul>
+                    <li>Example:int matrix[3][3];(a 3*3 matrix of integers)</li>
+                   </ul>
+                </li>
+                <li>Dynamic Arrays:Array that can change size during program execution, typically implemented using data structure like lists.
+                </li>
+            </ol>
+         </p>
+
+         <h2>Tutorial for Array</h2>
+         <table>
+            <tr>
+                <td><iframe src="https://www.youtube.com/embed/moZNKL37w-s" frameborder="0" height="250" width="400"></iframe></td>
+                <td><iframe src="https://www.youtube.com/embed/567332frcF0" frameborder="0" height="250" width="400"></iframe></td>
+                <td><iframe src="https://www.youtube.com/embed/hUdqNPhXOh4" frameborder="0" height="250" width="400"></iframe></td>
+             </tr>
+             
+            <tr>
+                <td><iframe src="https://www.youtube.com/embed/9_B6TmAHveU" frameborder="0" height="250" width="400"></iframe></td>
+                <td><iframe src="https://www.youtube.com/embed/V3vM_m2iFtk" frameborder="0" height="250" width="400"></iframe></td>
+                <td><iframe src="https://www.youtube.com/embed/YpZUgiT1N94" frameborder="0" height="250" width="400"></iframe></td>
+            </tr>
+                
+         </table>
+         </section>
+         
+
+         <section>
+
+         <!-- Tree -->
+         <section id="4">
+
+         <h2>Introduction to Trees</h2><br>
+         
+         <p>A tree is a hierarchial data structure that consists of nodes connected by edges. Each tree has a single root node at the top, from which all other nodes branch out.Nodes can have zero or more child nodes,and each child node can further branch out into more nodes. Trees are commonly used to represent hierarchial relationships , such as file systems or organizational structures. </p>
+         <img src="data:image/jpeg;base64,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" alt="what is trees">
+
+
+         
+            <h2>Characteristics of Trees</h2>
+            <ul>
+                <li>Root Node: The topmost node in a tree, which has no parent.</li>
+                <li>Child Node: A node that is a descendant of another node.</li>
+                <li>Parent Node: A node that has one or more child nodes.</li>
+                <li>Leaf Node: A node that has no children.</li>
+                <li>Depth: The number of edges from the root node to a specific node.</li>
+                <li>Height: The number of edges on the longest path from a node to a leaf.</li>
+            </ul>
+
+            <h3>Types of Trees</h3>
+            <ol>
+                <li>Binary Tree: Each node has at most two children, referred to as the left and right children.</li>
+                <li>Binary Search Tree (BST): A binary tree where the left child contains only nodes with values less than the parent node, and the right child contains only nodes with values greater than the parent node.</li>
+                <li>AVL Tree: A self-balancing binary search tree where the difference in heights between the left and right subtrees is at most one.</li>
+                <li>Red-Black Tree: A balanced binary search tree with an additional property that ensures the tree remains balanced during insertions and deletions.</li>
+                <li>N-ary Tree: A tree in which a node can have at most N children.</li>
+            </ol>
+         
+        <h3>Applications of Trees</h3>
+        <ul>
+            <li>Data Storage: Trees are used in databases for indexing data and improving search performance</li>
+            <li>File Systems: Hierarchical file systems use tree structures to organize files and directories.</li>
+            <li>Network Routing: Trees are used in routing algorithms to manage and optimize the flow of data across networks.</li>
+            <li>Artificial Intelligence: Trees, such as decision trees, are used in AI algorithms for decision-making processes.</li>
+        </ul>
+        
+        <h2>Tutorial for Array</h2>
+         <table>
+            <tr>
+                <td><iframe src="https://www.youtube.com/embed/_b0bfpO3b4I" frameborder="0" height="250" width="400"></iframe></td>
+                <td><iframe src="https://www.youtube.com/embed/P30p5jYsiDc" frameborder="0" height="250" width="400"></iframe></td>
+                <td><iframe src="https://www.youtube.com/embed/T78jHD4fNgc" frameborder="0" height="250" width="400"></iframe></td>
+             </tr>
+             
+            <tr>
+                <td><iframe src="https://www.youtube.com/embed/f7IZ0IXLvhI" frameborder="0" height="250" width="400"></iframe></td>
+                <td><iframe src="https://www.youtube.com/embed/z9GM2HB4mUk" frameborder="0" height="250" width="400"></iframe></td>
+                <td><iframe src="https://www.youtube.com/embed/wusLRj3XUdE" frameborder="0" height="250" width="400"></iframe></td>
+            </tr>
+                
+         </table>
+         
+         </section>
+         
+    <!--Graphs  -->
+    <section id="5">
+    <h2>Introduction to Graphs</h2>
+    <p>A graph is a data structure that consists of a set of vertices (or nodes) and a set of edges that connect pairs of vertices. Graphs are used to represent relationships or connections between various entities and are fundamental in computer science for modeling complex networks, such as social networks, transportation systems, and communication networks.</p>
+    <img src="data:image/png;base64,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" alt="Graph Data Structure" width="300" length="300">
+
+
+    <h3>Characteristics of Graphs</h3>
+    <ul>
+        <li>Vertices (Nodes): The fundamental units of a graph, representing entities in the graph.</li>
+        <li>Edges: Connections between pairs of vertices, which can be directed (one-way) or undirected (two-way).</li>
+        <li>Degree: The number of edges connected to a vertex. For directed graphs, a vertex can have an in-degree (number of incoming edges) and an out-degree (number of outgoing edges).</li>
+        <li>Path: A sequence of edges that connects a sequence of vertices</li>
+        <li>Cycle: A path that starts and ends at the same vertex without repeating any edges.</li>
+    </ul>
+
+    <h3>Types of Graphs</h3>
+    <ol>
+        <li>Directed Graph (Digraph): A graph where the edges have a direction, indicating the relationship flows from one vertex to another.</li>
+        <li>Undirected Graph: A graph where the edges do not have a direction, indicating a two-way relationship between vertices.</li>
+        <li>Weighted Graph: A graph where each edge has an associated weight or cost, often used to represent distances or costs in a network.</li>
+        <li>Unweighted Graph: A graph where all edges are treated equally, without any weights.</li>
+        <li>Cyclic Graph: A graph that contains at least one cycle.</li>
+        <li>Acyclic Graph: A graph that does not contain any cycles, such as a tree.</li>
+    </ol>
+
+    <h3>Applications of Graphs</h3>
+    <ol>
+        <li>Social Networks: Graphs are used to model relationships and interactions between individuals or entities in social media platforms.</li>
+        <li>Transportation Networks: Graphs represent roads, intersections, and routes in transportation systems, helping optimize travel and logistics.</li>
+        <li>Web Page Link Analysis: The structure of the web can be represented as a graph, with web pages as vertices and hyperlinks as edges, enabling search engines to analyze and rank pages.</li>
+        <li>Network Flow: Graphs are utilized in flow networks to model the flow of resources, such as electricity or data, through a network.</li>
+    </ol>
+
+    <h2>Tutorial for Graph</h2>
+         <table>
+            <tr>
+                <td><iframe src="https://www.youtube.com/embed/gGlfzqPT-hE" frameborder="0" height="250" width="400"></iframe></td>
+                <td><iframe src="https://www.youtube.com/embed/bxbrUGvBCnY" frameborder="0" height="250" width="400"></iframe></td>
+                <td><iframe src="https://www.youtube.com/embed/Vtu7qgF0ksw" frameborder="0" height="250" width="400"></iframe></td>
+             </tr>
+             
+            <tr>
+                <td><iframe src="https://www.youtube.com/embed/Vtu7qgF0ksw" frameborder="0" height="250" width="400"></iframe></td>
+                <td><iframe src="https://www.youtube.com/embed/2JgYwQ6TZ44" frameborder="0" height="250" width="400"></iframe></td>
+                <td><iframe src="https://www.youtube.com/embed/sPlN86EpjJA" frameborder="0" height="250" width="400"></iframe></td>
+            </tr>
+                
+         </table>
+         
+
+    
+    </section>
+    </main>
+
+
+    <footer>
+        <p>&copy All Rights are reserved by Rohit Negi.</p>
+    </footer>
+</body>
+</html>
+
+
+
+
+

@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+}
+
+
+.first{
+    display: inline-block;
+    background-color: orange;
+    height: 33vh;
+    width: 100vw;
+}
+
+.second{
+    display: inline-block;
+    background-color: white;
+    height: 33vh;
+    width: 100vw;
+}
+
+.third{
+    display: inline-block;
+    background-color: greenyellow;
+    height: 33vh;
+    width: 100vw;
+}

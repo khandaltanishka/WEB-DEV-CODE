@@ -1,0 +1,34 @@
+.first{
+    background-color: orange;
+    height: 200px;
+    width: 300px;
+    margin: 40px
+    /* display: inline; */
+    /* for making in inline element */
+}
+
+.second{
+    background-color: aqua;
+    height: 200px;
+    width: 300px;
+    margin: 40px;
+}
+
+span{
+    display: inline-block;
+    height: 100px;
+    width: 100px;
+
+    /* display: block; */
+    /* for make block level element */
+    background-color: blue;
+    margin: 30px;
+}
+
+/* for block element we gave height , width , margin */
+/* Inline Element height width nahi de sakte, margin hi de sakte hai sirf horizontal mein */
+/* display: inline-block;
+element behave hoga inline jaisa hi 
+lekin usmein hum height width dono laga salte hai */
+
+/* check ismein margin kaise woek karega */

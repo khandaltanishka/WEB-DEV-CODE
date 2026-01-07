@@ -1,0 +1,44 @@
+.card{
+    width: 40vw;
+    height: 30vw;
+    background-color: aqua;
+    border: 5px green solid;
+    padding: 10px;
+    margin: 20px 20px 20px 35vw;
+    
+}
+body{
+    background-color: antiquewhite;
+}
+
+h2{
+    color: green;
+    text-align: center;
+}
+
+p{
+    text-align: center;
+}
+
+h3{
+    text-align: center;
+}
+
+
+/* :hover */
+
+.card:hover {
+    transform: scale(2);
+    /* when we go to it it shown it scale 2 ( kuch bada karke dikayega reaction) 
+    (enlarges the elements by 10%)*/
+}
+.card:hover{
+    background-color: pink;
+}
+
+.card:hover h2 {
+    background-color: brown;
+}
+
+
+        

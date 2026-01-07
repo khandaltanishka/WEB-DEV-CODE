@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body> 
+    <!--Action Work -->
+    <form action="url_server">
+          
+        <legend>IT JEE Registration Form</legend>
+        <fieldset>
+        <label for="Uname">Full Name:</label>
+        <input type="text" id="Uname" name="Username">
+        <br>
+        <br>
+
+        <label for="Umail">Email:</label>
+        <input type="email" id="Umail" name="Usermail">
+        <br>
+        <br>
+
+        <label for="unum">Phone</label>
+        <input type="number" id="unum" name="Usernumber">
+        <br>
+        <br>
+
+        <label for="upass">Password</label>
+        <input type="password" id="upass" name="Userpassword">
+        <br>
+        <br>
+
+    
+        <label >Gender:</label>
+        <input type="radio" id="gmale" name="gender" value="male">
+        <label for="gmale">Male</label>
+
+        <input type="radio" id="gfemale" name="gender" value="female">
+        <label for="gfemale">Female</label>
+
+        <input type="radio" id="gother" name="gender" value="other">
+        <label for="gother">Other</label>
+        <br>
+        <br>
+
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="Userdob" min="2001-01-01" max="2005-12-31"> 
+        <br>
+        <br>
+
+        <label for="sname">School Name</label>
+        <input type="text" id="sname" name="Uschool">
+        <br>
+        <br>
+
+        <label for="fboard">Board</label>
+        <select name="uboard" id="fboard">
+            <option value="" disabled selected>Select your board</option>
+            <option value="cbse">CBSE</option>
+            <option value="rbse">RBSE</option>
+            <option value="up">UP</option>
+        </select>
+        <br>
+        <br>
+
+        <!--Year of Passing-->
+        <!---->
+        <label for="yop">Year of Passing:</label>
+        <input type="date" id="yop" name="uyop"  max="2025" min="2023">
+        <br>
+        <br>
+
+        <label for="eoc">Exam of Center</label>
+        <select name="EoC" id="eoc">
+            <option value="" disabled selected>Select Exam Center</option>
+            <option value="Dehradun">Dehradun</option>
+            <option value="Goa">Goa</option>
+            <option value="Mumbai">Mumbail</option>
+        </select>
+        <br>
+        <br>
+
+        <button>Register</button>
+        </fieldset>
+
+    </form>
+</body>
+</html>
